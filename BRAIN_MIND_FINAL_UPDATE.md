@@ -125,3 +125,12 @@ npm run build
 - `src/App.jsx`, `src/components/Sidebar.jsx`의 최신호 번호와 "1-14호 통합 검색" 문구를 갱신했습니다.
 - 참고: 처음 전달된 Doctor Plus 파일은 15호 원고였으며, 14호 원고(커피 원두 등급, 파우스트, 정신 증상과 예술, 왕과 사는 남자)로 교체했습니다.
 - 14호 전체본 `BM PDF/B_M 14호.pdf`(77p)를 추가했습니다. 앞표지 1쪽 + 7개 섹션 원본(판권·목차·Book Guide 포함) 순서이며, 재단선(trim box) 기준으로 잘라 크롭마크를 없앴고 섹션별 책갈피를 넣었습니다.
+
+## 2026-12-22 B&M 15호 추가
+
+- `public/B&M 15/`에 7개 섹션 PDF를 등록했습니다 (01 Special Topic 14p, 02 Morning Conference Case 8p, 03 Article Review 18p, 04 Special Review 5p, 05 Doctor Plus 18p, 06 Q_A 4p, 07 B-M News 4p).
+- 01 Special Topic은 판권·목차·빈 페이지 4쪽을 제외했고, 04 Special Review 끝의 Book Guide 1쪽을 제외했습니다.
+- 05 Doctor Plus(원본 23 MB)는 조각 이미지로 된 배 삽화 1쪽을 220 dpi로 래스터화하고 나머지 이미지를 170 dpi로 낮춰 5.6 MB로 정리했습니다.
+- 표지는 펼침면 PDF에서 앞표지만 잘라 `public/B&M 15호표지.png`로 저장했고, 전체본 `BM PDF/B_M 15호.pdf`(77p, 섹션 책갈피 포함)를 추가했습니다.
+- `src/data/generatedArchive.js`에 `bm-15-01`~`bm-15-07` 카드와 15호 issueMetadata를 추가했고, 14호 badge는 `아카이브`로 변경했습니다.
+- `src/App.jsx`, `src/components/Sidebar.jsx`의 최신호 번호와 "1-15호 통합 검색" 문구를 갱신했습니다.
